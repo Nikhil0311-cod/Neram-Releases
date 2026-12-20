@@ -105,3 +105,9 @@ Every APK in `v1.0` is signed with the official Neram RSA-4096 release certifica
 1514b292428f8b15fa4eca5a6e510e4896ad4d9b3ad0a6c930a3151d8cc1ab36  Neram-x86_64-release.apk
 f64f3171fc4aafcef4c027b3755fba92ae4b31edcbbb79c32bb53a7d1a3e54ff  Neram-universal-release.apk
 ```
+
+---
+
+## Feedback &amp; Feature Requests
+
+I'm open to **any suggestions and changes requested**! Found a bug, have a UI tweak in mind, or want a new feature? Open an issue on the [Issues page](https://github.com/Nikhil0311-cod/neram-releases/issues) — **valid feature requests are resolved within 48 hours**.
