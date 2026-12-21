@@ -9,7 +9,7 @@
 A refined Flux-inspired clock widget and live wallpaper for Android — with real-time **Liquid Glass** refraction, **photo-backed depth layering**, and fluid, minimalist design.
 
 <p>
-  <a href="https://github.com/Nikhil0311-cod/neram-releases/releases/latest">
+  <a href="https://github.com/Nikhil0311-cod/Neram-Releases/releases/latest">
     <img src="https://img.shields.io/badge/Download-v1.0-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download v1.0" />
   </a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-34C759?style=for-the-badge" alt="Android 8.0+" />
@@ -45,12 +45,12 @@ A refined Flux-inspired clock widget and live wallpaper for Android — with rea
 
 | Device Architecture | Best For | Size | Download |
 | :--- | :--- | :---: | :--- |
-| **`arm64-v8a`** *(Recommended)* | Modern 64-bit Android phones &amp; tablets | ~13 MB | [Neram-arm64-v8a-release.apk](https://github.com/Nikhil0311-cod/neram-releases/releases/download/v1.0/Neram-arm64-v8a-release.apk) |
-| **`armeabi-v7a`** | Older 32-bit Android phones | ~13 MB | [Neram-armeabi-v7a-release.apk](https://github.com/Nikhil0311-cod/neram-releases/releases/download/v1.0/Neram-armeabi-v7a-release.apk) |
-| **`x86_64`** | Chromebooks, Googlebooks, x86 tablets &amp; emulators | ~13 MB | [Neram-x86_64-release.apk](https://github.com/Nikhil0311-cod/neram-releases/releases/download/v1.0/Neram-x86_64-release.apk) |
-| **`universal`** | Not sure? Works on every supported Android device | ~13 MB | [Neram-universal-release.apk](https://github.com/Nikhil0311-cod/neram-releases/releases/download/v1.0/Neram-universal-release.apk) |
+| **`arm64-v8a`** *(Recommended)* | Modern 64-bit Android phones &amp; tablets | ~13 MB | [Neram-arm64-v8a-release.apk](https://github.com/Nikhil0311-cod/Neram-Releases/releases/download/v1.0/Neram-arm64-v8a-release.apk) |
+| **`armeabi-v7a`** | Older 32-bit Android phones | ~13 MB | [Neram-armeabi-v7a-release.apk](https://github.com/Nikhil0311-cod/Neram-Releases/releases/download/v1.0/Neram-armeabi-v7a-release.apk) |
+| **`x86_64`** | Chromebooks, Googlebooks, x86 tablets &amp; emulators | ~13 MB | [Neram-x86_64-release.apk](https://github.com/Nikhil0311-cod/Neram-Releases/releases/download/v1.0/Neram-x86_64-release.apk) |
+| **`universal`** | Not sure? Works on every supported Android device | ~13 MB | [Neram-universal-release.apk](https://github.com/Nikhil0311-cod/Neram-Releases/releases/download/v1.0/Neram-universal-release.apk) |
 
-Browse all releases on the [Releases page](https://github.com/Nikhil0311-cod/neram-releases/releases).
+Browse all releases on the [Releases page](https://github.com/Nikhil0311-cod/Neram-Releases/releases).
 
 ---
 
@@ -76,18 +76,6 @@ Browse all releases on the [Releases page](https://github.com/Nikhil0311-cod/ner
 
 ---
 
-## Brand Icons
-
-<div align="center">
-  <img src="assets/app-icon.png" alt="Neram Icon (Rounded)" width="96" height="96" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/app-icon-round.png" alt="Neram Icon (Round)" width="96" height="96" />
-  <br />
-  <sub>Adaptive launcher icon — rounded square &amp; circular variants</sub>
-</div>
-
----
-
 ## Integrity &amp; Signing Verification
 
 Every APK in `v1.0` is signed with the official Neram RSA-4096 release certificate.
@@ -110,4 +98,4 @@ f64f3171fc4aafcef4c027b3755fba92ae4b31edcbbb79c32bb53a7d1a3e54ff  Neram-universa
 
 ## Feedback &amp; Feature Requests
 
-I'm open to **any suggestions and changes requested**! Found a bug, have a UI tweak in mind, or want a new feature? Open an issue on the [Issues page](https://github.com/Nikhil0311-cod/neram-releases/issues) — **valid feature requests are resolved within 48 hours**.
+I'm open to **any suggestions and changes requested**! Found a bug, have a UI tweak in mind, or want a new feature? Open an issue on the [Issues page](https://github.com/Nikhil0311-cod/Neram-Releases/issues) — **valid feature requests are resolved within 48 hours**.
